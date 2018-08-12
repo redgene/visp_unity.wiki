@@ -1,5 +1,6 @@
 ## Google Summer of Code 2018
-This page covers the work done during the last 3-4 months on this project along with respective pull requests, targets met and future work. Other pages of this wiki (Introduction, Generating DLL and Unity Demo) contain detailed explanation on how to use ViSP functions in Unity by demonstrating Augmented Reality and Model-based Tracking.
+This page covers the overview of work done during the last 3-4 months on this project along with respective pull requests, targets met and future work. 
+Other pages of this wiki (Introduction, Generating DLL and Unity Demo) contain detailed explanation on how to use ViSP functions in Unity by demonstrating Augmented Reality and Model-based Tracking.
 
 Mentors for this project:
 * Marc Pouliquen
@@ -11,6 +12,7 @@ Relevant links for this project:
 
 ## Work timeline:
 I started working on this project in mid-February and main task was to develop an interface between ViSP libraries and Unity. First part was to get familiar the work done on this last year, which involved: learning to use unmanaged native plugins with Unity and then testing the code for 3D-to-2D projection (using ViSP functions in a wrapper) in Unity.
+During this time, other than work in Unity, I worked on creating a tutorial using ViSP and MATLAB [issue #143](https://github.com/lagadic/visp/issues/143) and proposed a solution in the [PR #321](https://github.com/lagadic/visp/pull/321).
 
 By 21st of Feb, I had developed the part wherein vpDetectorAprilTag class was used to return 0/1 depending on whether an AprilTag was present or not. An important point to note was that the image had to be flipped horizontally because of the difference in coordinate systems in Unity and Camera frame. You might notice this in the code (vispWrapper): every frame that the wrapper receives is first flipped before any computation is done on it.
 
