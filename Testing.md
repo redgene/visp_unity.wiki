@@ -43,6 +43,6 @@ By the starting of August, we started building the application made in Unity for
 <img src="" width="400" align="center">
 
 ## Future work
-Other than building the application for mobile devices, we can take on the following tasks in the future:
+Other than building the application for mobile devices, we can literally port any functionality that ViSP supports that can benefit the community that uses Unity for application development. Some of them are listed below:
 * Markerless model-based tracking using ViSP in Unity
 * 
