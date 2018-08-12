@@ -12,7 +12,7 @@ Relevant links for this project:
 
 ## Work timeline:
 I started working on this project in mid-February and main task was to develop an interface between ViSP libraries and Unity. First part was to get familiar the work done on this last year, which involved: learning to use unmanaged native plugins with Unity and then testing the code for 3D-to-2D projection (using ViSP functions in a wrapper) in Unity.
-During this time, other than work in Unity, I worked on creating a tutorial using ViSP and MATLAB [issue #143](https://github.com/lagadic/visp/issues/143) and proposed a solution in the [PR #321](https://github.com/lagadic/visp/pull/321).
+During this time, other than work in Unity, I worked on creating a tutorial using ViSP and MATLAB [issue #143](https://github.com/lagadic/visp/issues/143) and proposed a solution in the [PR #321](https://github.com/lagadic/visp/pull/321) which is available [here](http://visp-doc.inria.fr/doxygen/visp-daily/tutorial-visp-matlab.html).
 
 By 21st of Feb, I had developed the part wherein vpDetectorAprilTag class was used to return 0/1 depending on whether an AprilTag was present or not. An important point to note was that the image had to be flipped horizontally because of the difference in coordinate systems in Unity and Camera frame. You might notice this in the code (vispWrapper): every frame that the wrapper receives is first flipped before any computation is done on it.
 
@@ -36,14 +36,11 @@ Lines are used in Unity to represent edges. Another issue observed here was that
 
 This part was really interesting as it involved understanding the functions and then implementing them in Unity as well as in the wrapper. 
 
-By the starting of August, I started building the application made in Unity for Android/iOS. This last part is still in progress, as the following issues need to be resolved:
-
+By the starting of August, we started building the application made in Unity for Android/iOS. This last part is still in progress, as the following issues need to be resolved:
 * Unity cross-compiles C# code and links C++ plugins using IL2CPP (Intermediate Language To C++). IL2CPP requires Android NDK specifically version r13 otherwise it gives error. Also note that, even with the latest Unity (2018), IL2CPP supports only Android NDK r13.
 * So, it makes sense to cross-compile ViSP with only Android NDK r13 but ViSP requires Android NDK minimum version to be r16+ (link to CMake). openCV 3.4 compiled with NDK r13 and generated Native opencv shared objects (.so files).
 
-<img src="https://github.com/lagadic/visp_unity/blob/master/wiki/ArchitectureDiagram.png" width="400" align="center">
-
-
+<img src="" width="400" align="center">
 
 ## Future work
 Other than building the application for mobile devices, we can take on the following tasks in the future:
